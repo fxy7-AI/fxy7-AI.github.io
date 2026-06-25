@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>个人技术作品集 | Java & AI Agent开发</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", sans-serif;}
+        body {background: #f5f7fa; padding: 40px max(20px, calc(50% - 600px));}
+        .container {max-width: 1200px; margin: 0 auto;}
+        .head {text-align: center; margin-bottom: 50px;}
+        h1 {color: #222; font-size: 32px; margin-bottom: 12px;}
+        .info {color: #666; font-size: 16px; margin-bottom: 20px;}
+        .project-list {display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px;}
+        .card {background: white; border-radius: 12px; padding: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); transition: 0.2s;}
+        .card:hover {transform: translateY(-4px); box-shadow: 0 6px 20px rgba(0,0,0,0.12);}
+        .card h3 {color: #1967d2; margin-bottom: 10px; font-size: 20px;}
+        .card p {color: #555; line-height: 1.6; margin-bottom: 16px;}
+        .card a {display: inline-block; padding: 8px 16px; background: #1967d2; color: white; text-decoration: none; border-radius: 6px;}
+        .tip {margin-top: 60px; text-align: center; color: #888; font-size: 14px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="head">
+            <h1>个人技术作品集</h1>
+            <div class="info">Java后端开发 | AI Agent全栈开发 | 多模态/计算机视觉项目</div>
+            <div class="info">GitHub：<a href="https://github.com/fxy7-AI" target="_blank">github.com/fxy7-AI</a></div>
+        </div>
+
+        <div class="project-list">
+            <!-- 项目1 -->
+            <div class="card">
+                <h3>多模态智能监控系统</h3>
+                <p>基于FastAPI + 前端SPA开发，多模态数据实时采集、可视化监控平台</p>
+                <a href="./多模态智能监控系统/static/index.html" target="_blank">在线查看页面</a>
+            </div>
+            <!-- 项目2 -->
+            <div class="card">
+                <h3>基于多模态感知的机器人智能抓取仿真系统</h3>
+                <p>机器人视觉多模态感知算法，仿真抓取交互页面，前端单页应用</p>
+                <a href="./基于多模态感知的机器人智能抓取仿真系统/static/index.html" target="_blank">在线查看页面</a>
+            </div>
+            <!-- 项目3 -->
+            <div class="card">
+                <h3>计算机视觉检测</h3>
+                <p>图像目标检测算法演示平台，可视化推理结果，FastAPI后端驱动</p>
+                <a href="./计算机视觉检测/static/index.html" target="_blank">在线查看页面</a>
+            </div>
+            <!-- 项目4 -->
+            <div class="card">
+                <h3>文本情感分析系统</h3>
+                <p>NLP文本情感分类，在线输入文本实时输出情感预测结果</p>
+                <a href="./文本情感分析系统/static/index.html" target="_blank">在线查看页面</a>
+            </div>
+        </div>
+
+        <div class="tip">
+            注：在线页面仅展示前端界面，完整交互功能需本地启动FastAPI后端运行
+        </div>
+    </div>
+</body>
+</html>
